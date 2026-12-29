@@ -1,0 +1,5 @@
+TintMaskWithHair: true
+MaskMode: Green
+LowStaminaFlashHair: true
+LowStaminaFlashColor: "ff5a9e"
+HoldableFacingFlipable: true

@@ -1,0 +1,2 @@
+Gemini_Catgirl=Gemini Catgirl (ZipZipPipe)
+Gemini_Catgirl_Silhouette=Gemini Catgirl (Silhouette)

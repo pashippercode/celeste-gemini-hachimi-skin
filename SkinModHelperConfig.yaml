@@ -1,0 +1,16 @@
+- SkinName: "Gemini_Catgirl"
+  Player_List: true
+  Silhouette_List: false
+  Character_ID: "gemini_catgirl"
+  SkinDialogKey: "Gemini_Catgirl"
+
+- SkinName: "Gemini_Catgirl_NB"
+  Player_List: false
+  Silhouette_List: false
+  Character_ID: "gemini_catgirl_no_backpack"
+
+- SkinName: "Gemini_Catgirl_Silhouette"
+  Player_List: false
+  Silhouette_List: true
+  Character_ID: "gemini_catgirl_playback"
+  SkinDialogKey: "Gemini_Catgirl_Silhouette"

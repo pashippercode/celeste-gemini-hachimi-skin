@@ -1,0 +1,18 @@
+Gemini Catgirl Skin for Celeste
+Version 1.1.5
+
+Character design: ZipZipPipe
+Original character: Gemini (purple-haired catgirl mascot), created by ZipZipPipe.
+Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This is an unofficial, non-commercial fan work. It is not affiliated with,
+endorsed by, or sponsored by Google. Gemini is a trademark of Google LLC.
+Celeste is a trademark of Maddy Makes Games / EXOK.
+
+Requires Everest and SkinModHelperPlus.
+Redistribution/modification of the character artwork must comply with
+CC BY-NC-SA 4.0 (attribution, non-commercial, share-alike).
+
+AI disclosure: no generative image model was used for the sprites;
+LLM-assisted processing (scripts/pipeline) and manual adjustment were used.

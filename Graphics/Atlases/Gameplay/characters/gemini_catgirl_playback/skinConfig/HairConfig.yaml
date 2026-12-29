@@ -1,0 +1,95 @@
+OutlineColor: "20163c"
+HairFlash: true
+HairFloatingDashCount: 2
+HairAttrWithDashes:
+  - Dashes: 0
+    Color: "62bcf9"
+    Length: 5
+    Scale: "0.84, 0.84"
+    SegmentAttrs:
+      - Segment: "0"
+        Color: "62bcf9"
+      - Segment: "1"
+        Color: "74c8fb"
+      - Segment: "2"
+        Color: "88d4fc"
+      - Segment: "3"
+        Color: "9edffc"
+      - Segment: "4"
+        Color: "b4e8fd"
+      - Segment: "Outline"
+        Color: "162e54"
+      - Segment: "Trail"
+        Color: "5ab6f6"
+      - Segment: "DashPtcl"
+        Color: "9cdbff"
+      - Segment: "Flash"
+        Color: "ffffff"
+
+  - Dashes: 1
+    Color: "8688f2"
+    Length: 5
+    Scale: "0.84, 0.84"
+    SegmentAttrs:
+      - Segment: "0"
+        Color: "8688f2"
+      - Segment: "1"
+        Color: "9886f2"
+      - Segment: "2"
+        Color: "b088f0"
+      - Segment: "3"
+        Color: "ca8eec"
+      - Segment: "4"
+        Color: "e298e4"
+      - Segment: "Outline"
+        Color: "20163c"
+      - Segment: "Trail"
+        Color: "8486f4"
+      - Segment: "DashPtcl"
+        Color: "bcaeff"
+      - Segment: "Flash"
+        Color: "ffffff"
+
+  - Dashes: 2
+    Color: "f674c8"
+    Length: 6
+    Scale: "0.86, 0.86"
+    SegmentAttrs:
+      - Segment: "0"
+        Color: "f674c8"
+      - Segment: "1"
+        Color: "f884ce"
+      - Segment: "2"
+        Color: "fa94cc"
+      - Segment: "3"
+        Color: "faa4c8"
+      - Segment: "4"
+        Color: "fab4c2"
+      - Segment: "5"
+        Color: "f8c4be"
+      - Segment: "Outline"
+        Color: "36122e"
+      - Segment: "Trail"
+        Color: "f26ac2"
+      - Segment: "DashPtcl"
+        Color: "fcaed6"
+      - Segment: "Flash"
+        Color: "ffffff"
+
+  - Dashes: -1
+    Color: "f6c456"
+    Length: 5
+    Scale: "0.84, 0.84"
+    SegmentAttrs:
+      - Segment: "0"
+        Color: "f6c456"
+      - Segment: "1"
+        Color: "f4b64e"
+      - Segment: "2"
+        Color: "f2a652"
+      - Segment: "3"
+        Color: "ee9864"
+      - Segment: "4"
+        Color: "ea9a8e"
+      - Segment: "Outline"
+        Color: "381e0c"
